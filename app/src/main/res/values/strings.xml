@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Ruses</string>
+
+    <string-array name="hint_products">
+        <item>Кола</item>
+        <item>Лимонад</item>
+        <item>Молоко</item>
+        <item>Кефир</item>
+        <item>Яйца</item>
+        <item>Масло</item>
+        <item>Сыр</item>
+        <item>Творог</item>
+        <item>Йогурт</item>
+        <item>Хлеб</item>
+        <item>Колбаса</item>
+        <item>Сосиски</item>
+        <item>Курица</item>
+        <item>Огурцы</item>
+        <item>Бананы</item>
+        <item>Вода</item>
+        <item>Сок</item>
+        <item>Шоколад</item>
+        <item>Печенье</item>
+        <item>Чипсы</item>
+        <item>Макароны</item>
+    </string-array>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/item_container"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="@android:color/white"
+    android:layout_marginBottom="4dp"
+    android:elevation="2dp"
+    android:gravity="center_vertical"
+    android:longClickable="true">
+
+    <!-- Название товара -->
+    <TextView
+        android:id="@+id/product_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Хлеб"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary" />
+
+    <!-- Таймер -->
+    <TextView
+        android:id="@+id/timer_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="3 дня"
+        android:textSize="14sp"
+        android:textColor="@color/text_hint"
+        android:layout_marginEnd="16dp" />
+
+    <!-- Чекбокс для отметки -->
+    <CheckBox
+        android:id="@+id/checkbox_favorite"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:buttonTint="@color/primary_green"
+        android:scaleX="1.2"
+        android:scaleY="1.2" />
+
+</LinearLayout>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/item_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="@android:color/white"
+    android:layout_marginBottom="4dp"
+    android:elevation="1dp"
+    android:gravity="center_vertical"
+    android:longClickable="true">
+
+    <!-- Кнопка редактирования (слева) -->
+    <ImageButton
+        android:id="@+id/btn_edit"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/ic_edit"
+        android:background="?selectableItemBackgroundBorderless"
+        android:tint="@color/primary_green"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Название товара (центр) -->
+    <TextView
+        android:id="@+id/product_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Товар"
+        android:textSize="16sp"
+        android:textColor="@color/text_primary"
+        android:layout_gravity="center_vertical" />
+
+    <!-- ГАЛОЧКА (всегда справа) -->
+    <CheckBox
+        android:id="@+id/checkbox_select"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="8dp"
+        android:buttonTint="@color/primary_green" />
+
+</LinearLayout>
